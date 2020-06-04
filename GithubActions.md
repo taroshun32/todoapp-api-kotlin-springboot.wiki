@@ -14,7 +14,7 @@
 * WIP
 * 静的コード解析
 
-`Dangerfile` をで設定しています。  
+`Dangerfile` で設定しています。  
 参考 - [DANGER](https://danger.systems/ruby/)
 
 ### SchemaSpy
@@ -25,5 +25,5 @@ DB定義の変更時に実行されます。
 1. デフォルトで立ち上がっている mysql を終了
 2. Docker で mysql を立ち上げる
 3. SchemaSpy の Docker イメージを使用してファイルをビルド
-4. schemaフォルダにファイルを保存
+4. schemaフォルダに生成されたファイルを保存
 ```
