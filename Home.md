@@ -1,2 +1,2 @@
-・[GithubActionsについて](https://github.com/taroshun32/todoapp-api-kotlin-springboot/wiki/GithubActionsについて)  
+・[GithubActionsについて](https://github.com/taroshun32/todoapp-api-kotlin-springboot/wiki/GithubActions)  
 ・[ローカル環境構築](https://github.com/taroshun32/todoapp-api-kotlin-springboot/wiki/ローカル環境構築)
